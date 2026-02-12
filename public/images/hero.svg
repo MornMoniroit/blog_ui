@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="#111827" />
+  <rect width="1200" height="420" fill="url(#g)" opacity="0.12" />
+  <g fill="#ffffff" font-family="Helvetica, Arial, sans-serif">
+    <text x="60" y="120" font-size="38" font-weight="700">Featured story artwork</text>
+    <text x="60" y="170" font-size="18" opacity="0.9">Placeholder image exported from Figma — replace with real asset</text>
+  </g>
+</svg>
